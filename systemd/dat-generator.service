@@ -1,0 +1,50 @@
+[Unit]
+Description=Gunicorn daemon for DAT Generator
+After=network.target
+
+[Service]
+Type=notify
+User=dat-app
+Group=dat-app
+RuntimeDirectory=gunicorn
+WorkingDirectory=/opt/dat-generator/backend
+Environment="PATH=/opt/dat-generator/venv/bin"
+Environment="PYTHONPATH=/opt/dat-generator/backend"
+
+# Socket Unix (recommandé)
+ExecStart=/opt/dat-generator/venv/bin/gunicorn \
+    --bind unix:/run/gunicorn-dat.sock \
+    --workers 4 \
+    --worker-class sync \
+    --timeout 120 \
+    --graceful-timeout 30 \
+    --keep-alive 5 \
+    --log-level info \
+    --access-logfile /var/log/dat-generator/access.log \
+    --error-logfile /var/log/dat-generator/error.log \
+    app:app
+
+# Alternative: TCP socket
+# ExecStart=/opt/dat-generator/venv/bin/gunicorn \
+#     --bind 127.0.0.1:8000 \
+#     --workers 4 \
+#     app:app
+
+# Redémarrage automatique
+Restart=on-failure
+RestartSec=5s
+
+# Sécurité
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ProtectHome=true
+ReadWritePaths=/opt/dat-generator/backend/output /opt/dat-generator/backend/cache /var/log/dat-generator
+
+# Limites de ressources
+LimitNOFILE=4096
+MemoryLimit=2G
+CPUQuota=200%
+
+[Install]
+WantedBy=multi-user.target

@@ -1,0 +1,280 @@
+{
+  "os": {
+    "valides": [
+      {
+        "nom": "Rocky Linux",
+        "version": "9",
+        "statut": "recommande"
+      },
+      {
+        "nom": "Rocky Linux",
+        "version": "8",
+        "statut": "valide"
+      },
+      {
+        "nom": "Ubuntu Server",
+        "version": "22.04 LTS",
+        "statut": "recommande"
+      },
+      {
+        "nom": "Ubuntu Server",
+        "version": "20.04 LTS",
+        "statut": "valide"
+      },
+      {
+        "nom": "Debian",
+        "version": "12",
+        "statut": "recommande"
+      },
+      {
+        "nom": "Debian",
+        "version": "11",
+        "statut": "valide"
+      },
+      {
+        "nom": "RHEL",
+        "version": "9",
+        "statut": "valide"
+      },
+      {
+        "nom": "RHEL",
+        "version": "8",
+        "statut": "valide"
+      },
+      {
+        "nom": "Windows Server",
+        "version": "2022",
+        "statut": "valide"
+      },
+      {
+        "nom": "Windows Server",
+        "version": "2019",
+        "statut": "fin_support_proche"
+      }
+    ]
+  },
+  "langages": {
+    "valides": [
+      {
+        "nom": "Python",
+        "version": "3.11",
+        "statut": "recommande"
+      },
+      {
+        "nom": "Python",
+        "version": "3.10",
+        "statut": "valide"
+      },
+      {
+        "nom": "Java",
+        "version": "17 LTS",
+        "statut": "recommande"
+      },
+      {
+        "nom": "Java",
+        "version": "11 LTS",
+        "statut": "valide"
+      },
+      {
+        "nom": "JavaScript",
+        "version": "ES2022",
+        "statut": "recommande"
+      },
+      {
+        "nom": "TypeScript",
+        "version": "5.x",
+        "statut": "recommande"
+      },
+      {
+        "nom": "Go",
+        "version": "1.21",
+        "statut": "valide"
+      },
+      {
+        "nom": "PHP",
+        "version": "8.2",
+        "statut": "valide"
+      },
+      {
+        "nom": "C#",
+        "version": ".NET 7",
+        "statut": "valide"
+      }
+    ]
+  },
+  "frameworks_frontend": {
+    "valides": [
+      {
+        "nom": "React",
+        "version": "18.x",
+        "statut": "recommande"
+      },
+      {
+        "nom": "Vue.js",
+        "version": "3.x",
+        "statut": "recommande"
+      },
+      {
+        "nom": "Angular",
+        "version": "17.x",
+        "statut": "valide"
+      },
+      {
+        "nom": "Svelte",
+        "version": "4.x",
+        "statut": "valide"
+      },
+      {
+        "nom": "Next.js",
+        "version": "14.x",
+        "statut": "recommande"
+      }
+    ]
+  },
+  "frameworks_backend": {
+    "valides": [
+      {
+        "nom": "Flask",
+        "version": "3.x",
+        "statut": "recommande"
+      },
+      {
+        "nom": "Django",
+        "version": "4.x",
+        "statut": "recommande"
+      },
+      {
+        "nom": "FastAPI",
+        "version": "0.110",
+        "statut": "recommande"
+      },
+      {
+        "nom": "Spring Boot",
+        "version": "3.x",
+        "statut": "recommande"
+      },
+      {
+        "nom": "Express.js",
+        "version": "4.x",
+        "statut": "valide"
+      },
+      {
+        "nom": "Nest.js",
+        "version": "10.x",
+        "statut": "valide"
+      },
+      {
+        "nom": "Laravel",
+        "version": "10.x",
+        "statut": "valide"
+      }
+    ]
+  },
+  "bases_donnees": {
+    "valides": [
+      {
+        "nom": "PostgreSQL",
+        "version": "16",
+        "statut": "recommande"
+      },
+      {
+        "nom": "PostgreSQL",
+        "version": "15",
+        "statut": "valide"
+      },
+      {
+        "nom": "MySQL",
+        "version": "8.0",
+        "statut": "valide"
+      },
+      {
+        "nom": "MariaDB",
+        "version": "11.x",
+        "statut": "recommande"
+      },
+      {
+        "nom": "MongoDB",
+        "version": "7.0",
+        "statut": "valide"
+      },
+      {
+        "nom": "Redis",
+        "version": "7.2",
+        "statut": "recommande"
+      },
+      {
+        "nom": "Elasticsearch",
+        "version": "8.x",
+        "statut": "valide"
+      },
+      {
+        "nom": "Oracle",
+        "version": "19c",
+        "statut": "valide"
+      }
+    ]
+  },
+  "serveurs_web": {
+    "valides": [
+      {
+        "nom": "Nginx",
+        "version": "1.24",
+        "statut": "recommande"
+      },
+      {
+        "nom": "Apache",
+        "version": "2.4",
+        "statut": "valide"
+      },
+      {
+        "nom": "HAProxy",
+        "version": "2.8",
+        "statut": "recommande"
+      },
+      {
+        "nom": "Traefik",
+        "version": "2.10",
+        "statut": "valide"
+      },
+      {
+        "nom": "Caddy",
+        "version": "2.7",
+        "statut": "valide"
+      }
+    ]
+  },
+  "sso_auth": {
+    "valides": [
+      {
+        "nom": "Keycloak",
+        "version": "23.x",
+        "statut": "recommande"
+      },
+      {
+        "nom": "Auth0",
+        "version": "SaaS",
+        "statut": "valide"
+      },
+      {
+        "nom": "Okta",
+        "version": "SaaS",
+        "statut": "valide"
+      },
+      {
+        "nom": "Azure AD",
+        "version": "Cloud",
+        "statut": "valide"
+      },
+      {
+        "nom": "LDAP",
+        "version": "OpenLDAP 2.6",
+        "statut": "valide"
+      },
+      {
+        "nom": "SAML 2.0",
+        "version": "Standard",
+        "statut": "recommande"
+      }
+    ]
+  }
+}
