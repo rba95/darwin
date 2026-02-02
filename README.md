@@ -16,23 +16,15 @@ Application web optimisée pour générer des Documents d'Architecture Technique
 ## 📋 Prérequis
 
 ### Système Linux
-- **OS**: Rocky Linux 9, Ubuntu 22.04, ou Debian 11+
-- **Python**: 3.11+
-- **Node.js**: 18+ (pour le frontend)
+- **OS**: Debian 13+
+- **Python**: 3.13+
+- **React.js**: 20+ (pour le frontend)
 - **LibreOffice**: 7.0+ headless
 - **Nginx**: 1.20+
 - **Mémoire**: minimum 2 Go RAM
 - **Espace disque**: 5 Go minimum
 
 ### Paquets système
-
-**Rocky Linux / RHEL:**
-```bash
-sudo dnf install -y python3.11 python3.11-pip python3.11-devel \
-                     nginx \
-                     libreoffice-headless libreoffice-writer \
-                     gcc git
-```
 
 **Ubuntu / Debian:**
 ```bash
